@@ -1,19 +1,15 @@
 # CalcPython
 
-This is my attempt building a calculator using python, and also practice with git branching, as I also have no experience with both.
+An early Python calculator project exploring arithmetic, code documentation and Git branching as part of my programming foundations.
 
-I'll also try to document the code as much as possible so that i may understand it better.
-
-Documentation will be provided in English and Portuguese.
+Project notes are in English and Portuguese.
 
 
 ____
 
-Esta é a minha tentativa de construir uma calculadora usando python, e também praticar com git branching, já que também não tenho experiência com ambos.
+Um projeto inicial de uma calculadora em Python, desenvolvido para praticar operações aritméticas, documentação de código e gestão de branches com Git.
 
-Também tentarei documentar o código o máximo possível para que eu possa entendê-lo melhor.
-
-A documentação será fornecida em inglês e português.
+As notas do projeto estão em inglês e português.
 
 ___
 
