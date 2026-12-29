@@ -1,16 +1,17 @@
 # CalcPython
 
-An early Python calculator project exploring arithmetic, code documentation and Git branching as part of my programming foundations.
+An early command-line Python calculator for practicing arithmetic, conditional logic, user input and bilingual code documentation. It supports addition, subtraction, multiplication and division, with results rounded to three decimal places.
 
-Project notes are in English and Portuguese.
+## Run
 
+With Python 3 installed, run:
 
-____
+```sh
+python Calc.py
+```
 
-Um projeto inicial de uma calculadora em Python, desenvolvido para praticar operações aritméticas, documentação de código e gestão de branches com Git.
+The prompts are in Portuguese.
 
-As notas do projeto estão em inglês e português.
+## Português
 
-___
-
-# *Built by: Daniel P.*
+Calculadora simples em Python, desenvolvida para praticar operações aritméticas, condições, entrada de dados e documentação bilingue. Executa `python Calc.py` e segue as instruções no terminal.
